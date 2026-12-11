@@ -39,4 +39,4 @@ Local run on December 11, 2026, Python 3.13:
 - **Errors:** an unknown batch or a source edited after import exits with status 2 and leaves an existing packet untouched.
 - `make test`: 14 pytest tests pass.
 
-CI result is recorded once the M3 PR's checks finish.
+[PR #5 CI](https://github.com/iamjeshurun/clinic-migration-toolkit/actions/runs/48837125033) passed `make m3`, alongside the existing `make test m1` and `make m2` jobs.
