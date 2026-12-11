@@ -26,3 +26,17 @@ Next (L3): compare a full re-import with correction-aware replay after partial i
 `make m2` runs a synthetic interrupted import, checks rollback, compares replay with a clean rebuild from the same source and review history, and prints the changed field and conflict. While a revised source value is unresolved, the previous approved value retains its original provenance. The new value has its own open exception.
 
 [PR #2 functional CI](https://github.com/iamjeshurun/clinic-migration-toolkit/actions/runs/48722219331) passed `make test m1 m2`. M1 now has a standalone CI job for `make test m1`. The M2 job runs `make m2` to verify interrupted and correction-aware replay.
+
+## M3 · reviewer handoff packet
+
+`make m3` builds a synthetic database from the hand-written fixtures in `fixtures/m3/`, exports the batch B packet with `python -m clinic_toolkit.m3 export`, and checks it byte for byte against `fixtures/m3/expected_packet_batch_b.json`. It then runs `tests/test_m3.py` (9 functional tests) for the acceptance criteria in `SPEC-M3.md`.
+
+Local run on December 11, 2026, Python 3.13:
+- **Batch B packet:** 12 entries. 5 new, 1 changed, 1 unchanged, 1 approved, 1 approval carried forward, 1 stale approval, 1 open, 1 rejected.
+- **Replay:** re-importing batch B gives a byte-identical packet.
+- **Failed import:** an interrupted batch C rolls back, the batch B packet is unchanged, and exporting batch C fails as never imported.
+- **Read-only:** the database sha256 is unchanged by export.
+- **Errors:** an unknown batch or a source edited after import exits with status 2 and leaves an existing packet untouched.
+- `make test`: 14 pytest tests pass.
+
+CI result is recorded once the M3 PR's checks finish.
