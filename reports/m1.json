@@ -1,0 +1,101 @@
+{
+  "batch1": {
+    "decisions_applied": 0,
+    "exceptions": 23,
+    "replaced": 0,
+    "rows": 260,
+    "stored": 1537,
+    "unchanged": 0
+  },
+  "batch1_replay": {
+    "decisions_applied": 3,
+    "exceptions": 0,
+    "replaced": 0,
+    "rows": 260,
+    "stored": 0,
+    "unchanged": 1539
+  },
+  "batch1_with_decisions": {
+    "decisions_applied": 3,
+    "exceptions": 0,
+    "replaced": 0,
+    "rows": 260,
+    "stored": 2,
+    "unchanged": 1537
+  },
+  "batch2": {
+    "decisions_applied": 0,
+    "exceptions": 0,
+    "replaced": 23,
+    "rows": 35,
+    "stored": 63,
+    "unchanged": 124
+  },
+  "checks": {
+    "decided_values_carry_reviewer": true,
+    "decisions_applied": true,
+    "rejection_recorded": true,
+    "replay_changes_nothing": true,
+    "revisions_keep_history": true
+  },
+  "example_provenance": {
+    "dob": {
+      "batch": "batch1.csv",
+      "decided_by": null,
+      "raw": "08/21/1951",
+      "row": 21,
+      "value": "1951-08-21"
+    },
+    "first_name": {
+      "batch": "batch1.csv",
+      "decided_by": null,
+      "raw": "Tomas",
+      "row": 21,
+      "value": "Tomas"
+    },
+    "last_name": {
+      "batch": "batch1.csv",
+      "decided_by": null,
+      "raw": "Mensah",
+      "row": 21,
+      "value": "Mensah"
+    },
+    "phone": {
+      "batch": "batch1.csv",
+      "decided_by": null,
+      "raw": "555-295-2103",
+      "row": 21,
+      "value": "555-295-2103"
+    },
+    "reason": {
+      "batch": "batch1.csv",
+      "decided_by": null,
+      "raw": "follow-up",
+      "row": 21,
+      "value": "follow-up"
+    },
+    "visit_date": {
+      "batch": "batch1.csv",
+      "decided_by": "reviewer-A",
+      "raw": "2031-02-30",
+      "row": 21,
+      "value": "corrected-by-reviewer"
+    }
+  },
+  "exceptions": {
+    "open": 20,
+    "rejected": 1,
+    "resolved": 2
+  },
+  "field_history": {
+    "records": 23,
+    "rows": 23
+  },
+  "passed": true,
+  "patients": 270,
+  "synthetic": {
+    "batch1": 260,
+    "batch2": 35,
+    "seed": 7
+  }
+}

@@ -1,0 +1,24 @@
+record_id,field,batch,row,raw,raw_sha256,reason,status
+GS-0020,visit_date,batch1.csv,21,2031-02-30,be226e4c8aa4596b97d5bf4794fce2c20b1953f0dbb0ed616474d5c84ad28a37,not a valid ISO date,resolved
+GS-0022,dob,batch1.csv,23,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,blank,resolved
+GS-0039,dob,batch1.csv,40,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,rejected by reviewer-B: illegible on paper; leave empty,rejected
+GS-0061,visit_date,batch1.csv,62,2031-02-30,be226e4c8aa4596b97d5bf4794fce2c20b1953f0dbb0ed616474d5c84ad28a37,not a valid ISO date,open
+GS-0063,last_name,batch1.csv,64,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,blank,open
+GS-0066,last_name,batch1.csv,67,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,blank,open
+GS-0070,phone,batch1.csv,71,5551449,e57033bfe67a1bd70854e41916a75e351b07505cdfdd93899c4aa7b521a44469,phone not in 555-NNN-NNNN form,open
+GS-0072,phone,batch1.csv,73,5551311,c337f6a0804456ee0206469778c235ff6ccc7a022064918d1b2f20164004338d,phone not in 555-NNN-NNNN form,open
+GS-0086,phone,batch1.csv,87,5553597,1e733bb5cb6eac2ad2f55e61ff789b768c913e9dd5b8f7cddbcd0efbcc28ec4c,phone not in 555-NNN-NNNN form,open
+GS-0098,dob,batch1.csv,99,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,blank,open
+GS-0106,dob,batch1.csv,107,13/45/1990,30a16288e789d1b4b9d90c542ea2a72da867e80855e014b0be3d8455f9eb8249,not a valid MM/DD/YYYY date,open
+GS-0122,phone,batch1.csv,123,5552098,e6e1831b46505d0174f327d92fe2281bb257fcfeeb2c02d4347769a05956cedb,phone not in 555-NNN-NNNN form,open
+GS-0147,dob,batch1.csv,148,13/45/1990,30a16288e789d1b4b9d90c542ea2a72da867e80855e014b0be3d8455f9eb8249,not a valid MM/DD/YYYY date,open
+GS-0170,visit_date,batch1.csv,171,2031-02-30,be226e4c8aa4596b97d5bf4794fce2c20b1953f0dbb0ed616474d5c84ad28a37,not a valid ISO date,open
+GS-0175,dob,batch1.csv,176,13/45/1990,30a16288e789d1b4b9d90c542ea2a72da867e80855e014b0be3d8455f9eb8249,not a valid MM/DD/YYYY date,open
+GS-0181,visit_date,batch1.csv,182,2031-02-30,be226e4c8aa4596b97d5bf4794fce2c20b1953f0dbb0ed616474d5c84ad28a37,not a valid ISO date,open
+GS-0200,last_name,batch1.csv,201,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,blank,open
+GS-0209,phone,batch1.csv,210,5557706,37302a0eb60ae3726682e92dbc03cd889b77e3b3f4a218f819c8025c89d17540,phone not in 555-NNN-NNNN form,open
+GS-0233,dob,batch1.csv,234,13/45/1990,30a16288e789d1b4b9d90c542ea2a72da867e80855e014b0be3d8455f9eb8249,not a valid MM/DD/YYYY date,open
+GS-0237,dob,batch1.csv,238,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,blank,open
+GS-0248,last_name,batch1.csv,249,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,blank,open
+GS-0254,dob,batch1.csv,255,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,blank,open
+GS-0259,phone,batch1.csv,260,5559107,6d570923a64806465d32dd5e316abdd0e6a46a75fa23826f7efdf29370c7d6c3,phone not in 555-NNN-NNNN form,open

@@ -1,0 +1,28 @@
+[
+ {
+  "record_id": "GS-0020",
+  "field": "visit_date",
+  "raw_sha256": "be226e4c8aa4596b97d5bf4794fce2c20b1953f0dbb0ed616474d5c84ad28a37",
+  "action": "accept",
+  "value": "corrected-by-reviewer",
+  "reviewer": "reviewer-A",
+  "note": "read from paper file"
+ },
+ {
+  "record_id": "GS-0022",
+  "field": "dob",
+  "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "action": "accept",
+  "value": "corrected-by-reviewer",
+  "reviewer": "reviewer-A",
+  "note": "read from paper file"
+ },
+ {
+  "record_id": "GS-0039",
+  "field": "dob",
+  "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "action": "reject",
+  "reviewer": "reviewer-B",
+  "note": "illegible on paper; leave empty"
+ }
+]
