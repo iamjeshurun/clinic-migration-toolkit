@@ -20,3 +20,9 @@
 `make test`: 4 pytest tests pass.
 
 Next (L3): compare a full re-import with correction-aware replay after partial imports and revised records. That means showing which fields changed, whether approved decisions survived, and which conflicts needed review. FHIR export only if a concrete interoperability workflow needs it.
+
+## M2 · correction-aware recovery
+
+`make m2` runs a synthetic interrupted import, checks rollback, compares replay with a clean rebuild from the same source and review history, and prints the changed field and conflict. While a revised source value is unresolved, the previous approved value retains its original provenance. The new value has its own open exception.
+
+[PR #2 functional CI](https://github.com/iamjeshurun/clinic-migration-toolkit/actions/runs/48722219331) passed `make test m1 m2`. M1 now has a standalone CI job for `make test m1`. The M2 job runs `make m2` to verify interrupted and correction-aware replay.
