@@ -1,0 +1,278 @@
+{
+  "batch": "batch_b.csv",
+  "counts": {
+    "approval_carried_forward": 1,
+    "approved": 1,
+    "changed": 1,
+    "new": 5,
+    "open": 1,
+    "rejected": 1,
+    "stale_approval": 1,
+    "superseded": 0,
+    "unchanged": 1
+  },
+  "entries": [
+    {
+      "decision": {
+        "action": "accept",
+        "note": "read from synthetic paper file",
+        "raw_sha256": "9ba6c783301809252c138a2849a74a39ebd4618d0f317aba2465254efeff812c",
+        "reviewer": "reviewer-A"
+      },
+      "exception": {
+        "reason": "not a valid MM/DD/YYYY date",
+        "status": "open"
+      },
+      "field": "dob",
+      "prior": null,
+      "raw": "02/30/1980",
+      "raw_sha256": "db8c658aa60eb3ffb679475254b3223305f02e127c0d6dd4372dbc7360990f20",
+      "record_id": "SYN-101",
+      "reference_value": "1980-01-02",
+      "row": 2,
+      "source": {
+        "batch": "batch_a.csv",
+        "raw": "13/45/1980",
+        "row": 2
+      },
+      "status": "stale_approval",
+      "usable": false,
+      "value": null
+    },
+    {
+      "decision": null,
+      "exception": null,
+      "field": "first_name",
+      "prior": null,
+      "raw": "Example",
+      "raw_sha256": "d029f87e3d80f8fd9b1be67c7426b4cc1ff47b4a9d0a8461c826a59d8c5eb6cd",
+      "record_id": "SYN-101",
+      "reference_value": null,
+      "row": 2,
+      "source": {
+        "batch": "batch_a.csv",
+        "raw": "Example",
+        "row": 2
+      },
+      "status": "unchanged",
+      "usable": true,
+      "value": "Example"
+    },
+    {
+      "decision": {
+        "action": "reject",
+        "note": "illegible on synthetic paper file",
+        "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "reviewer": "reviewer-B"
+      },
+      "exception": {
+        "reason": "rejected by reviewer-B: illegible on synthetic paper file",
+        "status": "rejected"
+      },
+      "field": "last_name",
+      "prior": null,
+      "raw": "",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "record_id": "SYN-101",
+      "reference_value": null,
+      "row": 2,
+      "source": null,
+      "status": "rejected",
+      "usable": false,
+      "value": null
+    },
+    {
+      "decision": {
+        "action": "accept",
+        "note": "missing dashes",
+        "raw_sha256": "90e38c460436b657a19dee9e37f8ef632a39e6631576b72b727d4bf4db01de20",
+        "reviewer": "reviewer-A"
+      },
+      "exception": null,
+      "field": "phone",
+      "prior": null,
+      "raw": "5550100",
+      "raw_sha256": "90e38c460436b657a19dee9e37f8ef632a39e6631576b72b727d4bf4db01de20",
+      "record_id": "SYN-101",
+      "reference_value": null,
+      "row": 2,
+      "source": {
+        "batch": "batch_a.csv",
+        "raw": "5550100",
+        "row": 2
+      },
+      "status": "approval_carried_forward",
+      "usable": true,
+      "value": "555-010-0100"
+    },
+    {
+      "decision": null,
+      "exception": null,
+      "field": "reason",
+      "prior": {
+        "approved": false,
+        "batch": "batch_a.csv",
+        "raw": "fictional checkup",
+        "row": 2,
+        "value": "fictional checkup"
+      },
+      "raw": "fictional follow-up",
+      "raw_sha256": "f77ff6450d38683b8f1cd953b013710d951b2cd052131f1bee634cfe6f871e1e",
+      "record_id": "SYN-101",
+      "reference_value": null,
+      "row": 2,
+      "source": {
+        "batch": "batch_b.csv",
+        "raw": "fictional follow-up",
+        "row": 2
+      },
+      "status": "changed",
+      "usable": true,
+      "value": "fictional follow-up"
+    },
+    {
+      "decision": null,
+      "exception": {
+        "reason": "visit in the future",
+        "status": "open"
+      },
+      "field": "visit_date",
+      "prior": null,
+      "raw": "2031-01-01",
+      "raw_sha256": "89c4f820478a868f3ad4d087fcfbe010bb5832ebcb4a363ad2918055f31e35ee",
+      "record_id": "SYN-101",
+      "reference_value": "2025-03-01",
+      "row": 2,
+      "source": {
+        "batch": "batch_a.csv",
+        "raw": "2025-03-01",
+        "row": 2
+      },
+      "status": "open",
+      "usable": false,
+      "value": null
+    },
+    {
+      "decision": null,
+      "exception": null,
+      "field": "dob",
+      "prior": null,
+      "raw": "07/04/1975",
+      "raw_sha256": "030618289e0ca12ac2f59f3de8c5804b5fd1b9a4dc6ac826f39ae44cdce24e73",
+      "record_id": "SYN-102",
+      "reference_value": null,
+      "row": 3,
+      "source": {
+        "batch": "batch_b.csv",
+        "raw": "07/04/1975",
+        "row": 3
+      },
+      "status": "new",
+      "usable": true,
+      "value": "1975-07-04"
+    },
+    {
+      "decision": null,
+      "exception": null,
+      "field": "first_name",
+      "prior": null,
+      "raw": "Sample",
+      "raw_sha256": "95a2f1edb08a76120b82cec7c93ca477618639f04beac7d2aeba2dc039d43715",
+      "record_id": "SYN-102",
+      "reference_value": null,
+      "row": 3,
+      "source": {
+        "batch": "batch_b.csv",
+        "raw": "Sample",
+        "row": 3
+      },
+      "status": "new",
+      "usable": true,
+      "value": "Sample"
+    },
+    {
+      "decision": null,
+      "exception": null,
+      "field": "last_name",
+      "prior": null,
+      "raw": "Patient",
+      "raw_sha256": "835043ec8e6b792147ef928d14b2222534bfaeb36c321f991df59390116a6bc7",
+      "record_id": "SYN-102",
+      "reference_value": null,
+      "row": 3,
+      "source": {
+        "batch": "batch_b.csv",
+        "raw": "Patient",
+        "row": 3
+      },
+      "status": "new",
+      "usable": true,
+      "value": "Patient"
+    },
+    {
+      "decision": {
+        "action": "accept",
+        "note": "exchange digit dropped",
+        "raw_sha256": "7f0314e4b8beaa73c3b542fa0e3883886f2c1b86fa7faa2eabbb1d6fef4a1956",
+        "reviewer": "reviewer-B"
+      },
+      "exception": null,
+      "field": "phone",
+      "prior": null,
+      "raw": "555-0102",
+      "raw_sha256": "7f0314e4b8beaa73c3b542fa0e3883886f2c1b86fa7faa2eabbb1d6fef4a1956",
+      "record_id": "SYN-102",
+      "reference_value": null,
+      "row": 3,
+      "source": {
+        "batch": "batch_b.csv",
+        "raw": "555-0102",
+        "row": 3
+      },
+      "status": "approved",
+      "usable": true,
+      "value": "555-010-0102"
+    },
+    {
+      "decision": null,
+      "exception": null,
+      "field": "reason",
+      "prior": null,
+      "raw": "fictional vaccination",
+      "raw_sha256": "3b3d54c0b79989ebe8683b96b2daac916901184c6ea17cf78418bd079316cfc3",
+      "record_id": "SYN-102",
+      "reference_value": null,
+      "row": 3,
+      "source": {
+        "batch": "batch_b.csv",
+        "raw": "fictional vaccination",
+        "row": 3
+      },
+      "status": "new",
+      "usable": true,
+      "value": "fictional vaccination"
+    },
+    {
+      "decision": null,
+      "exception": null,
+      "field": "visit_date",
+      "prior": null,
+      "raw": "2025-04-02",
+      "raw_sha256": "a228c2740d94718168a260a7b5b36d3364c747215c5e8c0546c525818da8ab1f",
+      "record_id": "SYN-102",
+      "reference_value": null,
+      "row": 3,
+      "source": {
+        "batch": "batch_b.csv",
+        "raw": "2025-04-02",
+        "row": 3
+      },
+      "status": "new",
+      "usable": true,
+      "value": "2025-04-02"
+    }
+  ],
+  "schema_version": "clinic-m3-packet/1",
+  "source_sha256": "c4e7e7814f92f87b089ec905635e620b6547fa6e137eb33a27e8805be4dcf809",
+  "synthetic": true
+}
