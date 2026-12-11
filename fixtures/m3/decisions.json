@@ -1,0 +1,37 @@
+[
+ {
+  "record_id": "SYN-101",
+  "field": "dob",
+  "raw_sha256": "9ba6c783301809252c138a2849a74a39ebd4618d0f317aba2465254efeff812c",
+  "action": "accept",
+  "value": "1980-01-02",
+  "reviewer": "reviewer-A",
+  "note": "read from synthetic paper file"
+ },
+ {
+  "record_id": "SYN-101",
+  "field": "phone",
+  "raw_sha256": "90e38c460436b657a19dee9e37f8ef632a39e6631576b72b727d4bf4db01de20",
+  "action": "accept",
+  "value": "555-010-0100",
+  "reviewer": "reviewer-A",
+  "note": "missing dashes"
+ },
+ {
+  "record_id": "SYN-101",
+  "field": "last_name",
+  "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "action": "reject",
+  "reviewer": "reviewer-B",
+  "note": "illegible on synthetic paper file"
+ },
+ {
+  "record_id": "SYN-102",
+  "field": "phone",
+  "raw_sha256": "7f0314e4b8beaa73c3b542fa0e3883886f2c1b86fa7faa2eabbb1d6fef4a1956",
+  "action": "accept",
+  "value": "555-010-0102",
+  "reviewer": "reviewer-B",
+  "note": "exchange digit dropped"
+ }
+]
