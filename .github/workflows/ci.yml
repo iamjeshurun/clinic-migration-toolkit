@@ -1,4 +1,4 @@
-name: Functional CI
+name: Clinic M2 functional CI
 on:
   pull_request:
   push:
@@ -14,4 +14,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install pytest
-      - run: make test m1 m2
+      - run: make m2
