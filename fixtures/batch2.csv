@@ -1,0 +1,36 @@
+record_id,first_name,last_name,dob,phone,visit_date,reason
+GS-0204,Tomas,Novak,07/28/1945,555-140-5710,2025-08-01,follow-up
+GS-0233,Tomas,Reyes,04/10/1980,555-455-3735,2025-09-02,vaccination
+GS-0024,Kofi,Reyes,02/05/1964,555-708-9417,2025-08-27,blood pressure
+GS-0021,Ama,Okafor,06/20/1953,555-100-3478,2025-09-04,vaccination
+GS-0018,Sam,Osei,07/18/1954,555-704-9746,2025-03-23,lab results
+GS-0222,Lena,Byrne,06/26/2003,555-951-6654,2025-11-19,checkup
+GS-0165,Priya,Osei,04/05/1947,555-623-3152,2025-07-17,vaccination
+GS-0159,Sam,Mensah,04/11/1978,555-303-3983,2025-07-06,blood pressure
+GS-0069,Omar,Osei,03/22/2000,555-498-6343,2025-12-16,follow-up
+GS-0235,Yara,Okafor,04/21/1968,555-438-4150,2025-06-23,vaccination
+GS-0174,Joel,Silva,11/14/1986,555-853-2439,2025-02-10,blood pressure
+GS-0160,Sam,Lindqvist,05/22/2005,555-272-5330,2025-02-25,lab results
+GS-0070,Nia,Silva,12/20/1963,555-565-4630,2025-11-14,blood pressure
+GS-0161,Sam,Tanaka,11/28/1949,555-668-9543,2025-10-23,checkup
+GS-0139,Nia,Silva,09/03/1985,555-827-7009,2025-07-10,blood pressure
+GS-0207,Sam,Haddad,08/14/1952,555-661-5975,2025-07-08,medication refill
+GS-0237,Ama,Mensah,05/04/1971,555-294-8783,2025-10-25,blood pressure
+GS-0010,Kofi,Byrne,01/22/1971,555-417-1507,2025-06-23,vaccination
+GS-0249,Ama,Mensah,01/23/2003,555-326-4093,2025-11-22,lab results
+GS-0026,Nia,Okafor,09/10/1994,555-812-5278,2025-09-12,follow-up
+GS-0065,Ines,Reyes,06/11/1961,555-699-7495,2025-05-07,vaccination
+GS-0032,Nia,Okafor,11/03/1996,555-461-3659,2025-08-06,medication refill
+GS-0134,Kofi,Reyes,10/07/1998,555-624-3912,2025-08-20,vaccination
+GS-0004,Ines,Silva,04/02/1948,555-670-6332,2025-03-18,checkup
+GS-0112,Tomas,Mensah,10/05/2005,555-391-4541,2025-10-05,medication refill
+GS-0261,Ama,Silva,01/25/1963,555-664-2094,2025-10-28,vaccination
+GS-0262,Ines,Lindqvist,11/02/1973,555-954-8207,2025-06-24,checkup
+GS-0263,Omar,Silva,04/22/1978,555-526-6521,2025-11-12,follow-up
+GS-0264,Joel,Haddad,04/20/1988,555-940-9483,2025-02-24,blood pressure
+GS-0265,Nia,Silva,08/09/2004,555-522-2693,2025-01-14,lab results
+GS-0266,Tomas,Osei,02/16/1982,555-253-7847,2025-05-28,lab results
+GS-0267,Yara,Tanaka,02/13/1983,555-394-6777,2025-05-12,medication refill
+GS-0268,Tomas,Reyes,09/20/1978,555-106-9184,2025-07-15,vaccination
+GS-0269,Lena,Lindqvist,09/10/1956,555-689-7176,2025-10-08,checkup
+GS-0270,Joel,Novak,06/11/1997,555-433-4347,2025-07-01,checkup
